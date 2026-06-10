@@ -3,7 +3,7 @@
 
 Medical education is one of the most respected professions in India. A huge number of candidates want to become doctors. However, the cost of medical education is so high that several families can’t afford it. This is where scholarship schemes can be a game changer. AIPMST Primary is a program that assists students through financial help for the completion of their medical courses.
 
-AIPMST Primary or All India Pre-Medical Scholarship Test is a web-based examination for scholarships targeted at students planning a medical career. It offers a great chance to get a scholarship for medical students and ease the financial load of their education.
+AIPMST Primary or All India Pre-Medical Scholarship Test is a web-based examination for scholarships targeted at students planning a medical career. It offers a great chance to get a [scholarship for medical students](https://www.aipmstprimary.co.in/) and ease the financial load of their education.
 ## What is AIPMST Primary?
 AIPMST Primary is a web based test meant for students who want to enter medical and health related fields. The test is used to recognize capable students and give them scholarships as per their merit.
 The objective of AIPMST Primary is to help the students who are bright in the medical line but financially they are weak. Scholarships help students to focus on their studies without worrying about financial issues
@@ -64,7 +64,7 @@ Through facilitating a scholarship for medical students, the scheme effectively 
 Besides, the scholarship test cultivates vigorous rivalry and academic development. It encourages learners to strengthen their understanding of the subject matter, a fundamental factor for succeeding in medical studies as well as the healthcare profession ahead.
 ## Conclusion
 AIPMST Primary is a great way for future doctors and healthcare professionals to get started. Not only does it test one's medical knowledge, but it also helps cover the expenses of those who are worthy of the scholarship, because of this making medical education more accessible.
-Any student looking for a scholarship for medical students, AIPMST Primary is definitely worth considering as it can A lot help them to reach their career objectives. If candidates really start understanding benefits, eligibility criteria, and how to apply, they will plan their preparation better and will have a higher chance of success.
+Any student looking for a [Scholarships for medical students](https://www.aipmstprimary.co.in/about-aipmst-primary), AIPMST Primary is definitely worth considering as it can A lot help them to reach their career objectives. If candidates really start understanding benefits, eligibility criteria, and how to apply, they will plan their preparation better and will have a higher chance of success.
 ## FAQs
 
 **1. What is AIPMST Primary?**
